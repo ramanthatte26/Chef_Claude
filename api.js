@@ -96,7 +96,7 @@ app.post("/api/recipe", async (req, res) => {
           content: `I have ${ingredientsString}. Please give me an Indian recipe you'd recommend!`,
         },
       ],
-      max_tokens: 512,
+      max_tokens: 1024,
       // temperature: 0.7,
       // top_p: 0.9,
     });
