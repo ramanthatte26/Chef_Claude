@@ -49,6 +49,8 @@ Chef_Claude/
 │   │   └── MainContent.jsx
 │   └── assets/         # Images & static assets
 │       └── chef-claude-icon.png
+├── demo/
+│   └── Chef Claude_preview.mp4   # Demo video
 ```
 
 ---
@@ -57,14 +59,14 @@ Chef_Claude/
 
 ### 1️⃣ Clone the repository
 
-```bash
-git clone https://github.com/your-username/Chef_Claude.git
+```sh
+git clone https://github.com/ramanthatte26/Chef_Claude.git
 cd Chef_Claude
 ```
 
 ### 2️⃣ Install dependencies
 
-```bash
+```sh
 npm install
 ```
 
@@ -74,22 +76,27 @@ Create a `.env` file in the root directory:
 
 ```env
 HF_ACCESS_TOKEN=your_huggingface_token_here
-PORT=5000
+PORT=3001
 ```
 
 ### 4️⃣ Run the development server
 
-Frontend (Vite):
+Start both frontend and backend:
 
-```bash
+```sh
 npm run dev
 ```
 
-Backend (Express):
+Or run them separately:
 
-```bash
-node api.js
-```
+- **Backend:**
+  ```sh
+  node api.js
+  ```
+- **Frontend:**
+  ```sh
+  npm run dev
+  ```
 
 ---
 
@@ -114,6 +121,4 @@ node api.js
 
 ## 🎥 Demo
 
-<video src="./demo/Chef Claude_preview.mp4" controls width="600">
-  Your browser does not support the video tag.
-</video>
+[▶️ Download and watch the demo video](demo/Chef%20Claude_preview.mp4)

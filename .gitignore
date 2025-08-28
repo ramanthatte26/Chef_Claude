@@ -37,6 +37,7 @@ Desktop.ini
 
 # Asset and video files
 *.mp4
+!demo/Chef Claude_preview.mp4
 *.avi
 *.mov
 *.webm
