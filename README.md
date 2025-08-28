@@ -121,4 +121,4 @@ Or run them separately:
 
 ## 🎥 Demo
 
-[▶️ Download and watch the demo video](demo/Chef%20Claude_preview.mp4)
+[▶️ Watch the demo video on Google Drive](https://drive.google.com/drive/folders/1ndwnCewNOD2PF0KwosDZ0widsVP5RWij?usp=sharing)
